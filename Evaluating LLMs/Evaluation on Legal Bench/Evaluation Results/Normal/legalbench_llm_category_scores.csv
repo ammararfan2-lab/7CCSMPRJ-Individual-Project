@@ -1,0 +1,26 @@
+category,model,prompting,legalbench_score,exact_match_score,num_samples
+Interpretation,llama2:13b,prompt,44.16025862068965,48.31896551724138,2320
+Interpretation,llama3:8b,prompt,35.36405172413793,36.85344827586207,2319
+Interpretation,mistral,prompt,56.11060344827586,59.6551724137931,2320
+Interpretation,openchat:7b,prompt,58.70939655172414,61.47689655172414,2319
+Interpretation,phi3:mini,prompt,31.610673076923078,31.497884615384617,1949
+Issue Spotting,llama2:13b,prompt,20.4875,21.875,320
+Issue Spotting,llama3:8b,prompt,32.875625,35.9375,320
+Issue Spotting,mistral,prompt,49.238125,53.75,320
+Issue Spotting,openchat:7b,prompt,54.28125,54.6875,320
+Issue Spotting,phi3:mini,prompt,12.0175,11.7675,311
+Rhetorical Understanding,llama2:13b,prompt,37.30142857142857,32.142857142857146,140
+Rhetorical Understanding,llama3:8b,prompt,54.71,47.857142857142854,140
+Rhetorical Understanding,mistral,prompt,60.105714285714285,51.42857142857143,140
+Rhetorical Understanding,openchat:7b,prompt,73.45142857142856,69.28571428571429,140
+Rhetorical Understanding,phi3:mini,prompt,23.618,22.0,96
+Rule Conclusion,llama2:13b,prompt,54.141818181818174,56.36363636363637,220
+Rule Conclusion,llama3:8b,prompt,56.442727272727275,56.53090909090909,219
+Rule Conclusion,mistral,prompt,58.653636363636366,58.63636363636363,220
+Rule Conclusion,openchat:7b,prompt,57.540000000000006,58.63636363636363,220
+Rule Conclusion,phi3:mini,prompt,51.11555555555555,52.77777777777778,177
+Rule Recall,llama2:13b,prompt,21.875,17.5,40
+Rule Recall,llama3:8b,prompt,25.0,20.0,40
+Rule Recall,mistral,prompt,27.085,22.5,40
+Rule Recall,openchat:7b,prompt,31.25,27.5,40
+Rule Recall,phi3:mini,prompt,16.665,15.0,40
