@@ -1,0 +1,76 @@
+category,model,prompting,legalbench_score,exact_match_score,num_samples
+Interpretation,llama2:13b,cot,33.59787037037037,32.870370370370374,208
+Interpretation,llama2:13b,fewshot,33.780462962962964,32.407407407407405,207
+Interpretation,llama2:13b,zeroshot,33.02644859813084,32.242990654205606,208
+Interpretation,llama3:8b,cot,52.38851851851852,51.388888888888886,204
+Interpretation,llama3:8b,fewshot,57.46074074074074,56.48148148148148,207
+Interpretation,llama3:8b,zeroshot,51.74861111111112,50.46296296296296,207
+Interpretation,mistral,cot,56.687222222222225,55.55555555555556,210
+Interpretation,mistral,fewshot,56.59722222222222,55.55555555555556,210
+Interpretation,mistral,zeroshot,55.16046296296296,54.629629629629626,210
+Interpretation,openchat:7b,cot,59.250648148148144,58.333333333333336,210
+Interpretation,openchat:7b,fewshot,64.32601851851852,62.96296296296296,210
+Interpretation,openchat:7b,zeroshot,57.35157407407408,56.01851851851852,210
+Interpretation,phi3:mini,cot,51.023611111111116,50.46296296296296,210
+Interpretation,phi3:mini,fewshot,52.338888888888896,51.388888888888886,210
+Interpretation,phi3:mini,zeroshot,50.04824074074074,49.53703703703704,210
+Issue Spotting,llama2:13b,cot,9.090909090909092,9.090909090909092,20
+Issue Spotting,llama2:13b,fewshot,9.090909090909092,9.090909090909092,20
+Issue Spotting,llama2:13b,zeroshot,9.090909090909092,9.090909090909092,20
+Issue Spotting,llama3:8b,cot,22.727272727272727,22.727272727272727,20
+Issue Spotting,llama3:8b,fewshot,4.545454545454546,4.545454545454546,20
+Issue Spotting,llama3:8b,zeroshot,4.545454545454546,4.545454545454546,19
+Issue Spotting,mistral,cot,27.272727272727273,27.272727272727273,20
+Issue Spotting,mistral,fewshot,13.636363636363637,13.636363636363637,20
+Issue Spotting,mistral,zeroshot,9.090909090909092,9.090909090909092,20
+Issue Spotting,openchat:7b,cot,9.090909090909092,9.090909090909092,20
+Issue Spotting,openchat:7b,fewshot,13.636363636363637,13.636363636363637,20
+Issue Spotting,openchat:7b,zeroshot,13.636363636363637,13.636363636363637,20
+Issue Spotting,phi3:mini,cot,36.36363636363637,36.36363636363637,20
+Issue Spotting,phi3:mini,fewshot,13.636363636363637,13.636363636363637,20
+Issue Spotting,phi3:mini,zeroshot,18.181818181818183,18.181818181818183,20
+Rhetorical Understanding,llama2:13b,cot,28.571428571428573,28.571428571428573,14
+Rhetorical Understanding,llama2:13b,fewshot,21.428571428571427,21.428571428571427,14
+Rhetorical Understanding,llama2:13b,zeroshot,42.857142857142854,42.857142857142854,14
+Rhetorical Understanding,llama3:8b,cot,57.142857142857146,57.142857142857146,13
+Rhetorical Understanding,llama3:8b,fewshot,57.142857142857146,57.142857142857146,13
+Rhetorical Understanding,llama3:8b,zeroshot,71.42857142857143,71.42857142857143,14
+Rhetorical Understanding,mistral,cot,78.57142857142857,78.57142857142857,14
+Rhetorical Understanding,mistral,fewshot,78.57142857142857,78.57142857142857,14
+Rhetorical Understanding,mistral,zeroshot,71.42857142857143,71.42857142857143,14
+Rhetorical Understanding,openchat:7b,cot,71.42857142857143,71.42857142857143,14
+Rhetorical Understanding,openchat:7b,fewshot,71.42857142857143,71.42857142857143,14
+Rhetorical Understanding,openchat:7b,zeroshot,71.42857142857143,71.42857142857143,14
+Rhetorical Understanding,phi3:mini,cot,57.142857142857146,57.142857142857146,14
+Rhetorical Understanding,phi3:mini,fewshot,42.857142857142854,42.857142857142854,14
+Rhetorical Understanding,phi3:mini,zeroshot,64.28571428571429,64.28571428571429,13
+Rule Conclusion,llama2:13b,cot,31.818181818181817,31.818181818181817,22
+Rule Conclusion,llama2:13b,fewshot,13.636363636363637,13.636363636363637,22
+Rule Conclusion,llama2:13b,zeroshot,31.818181818181817,31.818181818181817,22
+Rule Conclusion,llama3:8b,cot,54.54545454545455,54.54545454545455,22
+Rule Conclusion,llama3:8b,fewshot,50.0,45.45454545454545,21
+Rule Conclusion,llama3:8b,zeroshot,59.09090909090909,59.09090909090909,22
+Rule Conclusion,mistral,cot,63.63636363636363,63.63636363636363,22
+Rule Conclusion,mistral,fewshot,54.54545454545455,54.54545454545455,22
+Rule Conclusion,mistral,zeroshot,63.63636363636363,63.63636363636363,22
+Rule Conclusion,openchat:7b,cot,54.54545454545455,54.54545454545455,22
+Rule Conclusion,openchat:7b,fewshot,50.0,50.0,22
+Rule Conclusion,openchat:7b,zeroshot,50.0,50.0,22
+Rule Conclusion,phi3:mini,cot,50.0,50.0,22
+Rule Conclusion,phi3:mini,fewshot,59.09090909090909,59.09090909090909,22
+Rule Conclusion,phi3:mini,zeroshot,72.72727272727273,72.72727272727273,22
+Rule Recall,llama2:13b,cot,0.0,0.0,4
+Rule Recall,llama2:13b,fewshot,25.0,25.0,4
+Rule Recall,llama2:13b,zeroshot,25.0,25.0,4
+Rule Recall,llama3:8b,cot,25.0,25.0,4
+Rule Recall,llama3:8b,fewshot,50.0,50.0,4
+Rule Recall,llama3:8b,zeroshot,25.0,25.0,4
+Rule Recall,mistral,cot,0.0,0.0,4
+Rule Recall,mistral,fewshot,25.0,25.0,4
+Rule Recall,mistral,zeroshot,0.0,0.0,4
+Rule Recall,openchat:7b,cot,25.0,25.0,4
+Rule Recall,openchat:7b,fewshot,25.0,25.0,4
+Rule Recall,openchat:7b,zeroshot,25.0,25.0,4
+Rule Recall,phi3:mini,cot,0.0,0.0,4
+Rule Recall,phi3:mini,fewshot,25.0,25.0,4
+Rule Recall,phi3:mini,zeroshot,25.0,25.0,4
